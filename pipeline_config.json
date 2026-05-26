@@ -1,0 +1,13 @@
+{
+  "AWS_REGION": "ca-central-1",
+  "ACCOUNT_ID": "775615218448",
+  "RAW_BUCKET": "ifta-evidence-raw-775615218448",
+  "PROCESSED_BUCKET": "ifta-evidence-processed-775615218448",
+  "CURATED_BUCKET": "ifta-evidence-curated-775615218448",
+  "KMS_KEY_ID": "none",
+  "KMS_KEY_ARN": "none",
+  "LAMBDA_ROLE_ARN": "none",
+  "GLUE_ROLE_ARN": "none",
+  "TEXTRACT_ROLE_ARN": "none",
+  "FUEL_EXTRACTION_KEY": "fuel-invoices/textract-json/fuel_invoices_extracted.json"
+}
